@@ -1,3 +1,70 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Coqui TTS: Text to Speech and Voice Clone Training on Your Own PC
+
+**Coqui TTS is an open source toolkit for speech synthesis with pretrained models in over 1100 languages and tools to train or fine-tune your own voice. SECourses has setup scripts for it.**
+
+<a href="https://www.patreon.com/posts/101388382"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Coqui TTS (coqui-ai/TTS) Auto Installer, Trainer &amp; Gradio App Scripts"></a>
+<a href="https://furkangozukara.com/apps/coqui-tts-coqui-ai-tts-auto-installer-trainer-gradio-app-scripts/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=FHhLMMEkmOQ"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Coqui TTS (coqui-ai/TTS) Auto Installer, Trainer & Gradio App Scripts](https://www.patreon.com/posts/101388382)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [coqui-ai/TTS](https://github.com/coqui-ai/TTS)
+
+Coqui TTS is the text to speech library of the coqui-ai project. It comes with ready models, training and fine-tuning tools, and utilities to check and clean a speech dataset. This repository is a copy from October 2023.
+
+SECourses shared an installer, a trainer script and a Gradio app for Coqui TTS on Patreon in 2024. That post has no step by step guide and stays online for reference. The voice cloning app that SECourses maintains today is Ultimate TTS.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=FHhLMMEkmOQ"><img src="https://img.youtube.com/vi/FHhLMMEkmOQ/maxresdefault.jpg" width="100%" alt="Coqui XTTS v2 Fine-Tuned Model Test: Text to Speech in a Gradio Web UI (2023 Demo)"></a><br><a href="https://www.youtube.com/watch?v=FHhLMMEkmOQ"><b>Coqui XTTS v2 Fine-Tuned Model Test: Text to Speech in a Gradio Web UI (2023 Demo)</b></a><br><a href="https://furkangozukara.com/videos/coqui-xtts-v2-fine-tuned-model-test-text-to-speech-in-a-gradio-web-ui/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Coqui TTS (coqui-ai/TTS) Auto Installer, Trainer & Gradio App Scripts](https://furkangozukara.com/apps/coqui-tts-coqui-ai-tts-auto-installer-trainer-gradio-app-scripts/): Coqui TTS auto installer, trainer and Gradio app scripts for coqui-ai/TTS, an open source text to speech model that supports full voice clone training.
+- [Best Local TTS Voice Cloning in 2026 With IndexTTS 2.5, OmniVoice and AuK](https://furkangozukara.com/guides/best-local-tts-voice-cloning/): Best local TTS voice cloning 2026 options compared, with IndexTTS 2.5, OmniVoice and AuK for cloning and training, RVC for conversion, and GPUs from 6 GB.
+- [Local ElevenLabs Alternative: Voice Cloning, TTS, Transcription and AI Music on Your Own GPU](https://furkangozukara.com/guides/elevenlabs-alternative-local-voice-cloning-tts/): Looking for an ElevenLabs alternative? Run voice cloning, offline text to speech, transcription, music and lip sync locally on your own GPU. Apps and speeds.
+- [AI Text to Speech (TTS), Voice Cloning & Speech to Text Tutorials](https://furkangozukara.com/playlists/tts-tutorials/): Generate natural speech from text and clone a voice from a short sample on your own PC.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://www.patreon.com/posts/139297407)**: Ultimate Text to Speech Generator clones any voice from a short clip and trains your own voice; IndexTTS 2.5 made 31 s of speech in 18 s on an RTX 5090. ([guide](https://furkangozukara.com/apps/ultimate-tts-voice-cloning-training-app-with-indextts-2-5-omnivoice/))
+- **[Ultimate TTS Tutorial: Voice Training & Cloning in 600+ Languages](https://www.patreon.com/posts/171602864)**: Ultimate TTS full Windows tutorial covering voice cloning, automatic take selection, multilingual speech and OmniVoice full fine-tuning in 600+ languages. ([guide](https://furkangozukara.com/apps/ultimate-tts-tutorial-voice-training-cloning-in-600-languages/))
+- **[IndexTTS 2.5 Premium Guide: Voice Cloning, Training & Audiobooks](https://www.patreon.com/posts/168604730)**: IndexTTS 2.5 Premium guide to the SECourses voice cloning and generation app: long-form narration, LoRA/DoRA voice training, batches and low-VRAM setup. ([guide](https://furkangozukara.com/apps/indextts-2-5-premium-guide-voice-cloning-training-audiobooks/))
+
+## ❓ Questions and answers
+
+**Where are the SECourses scripts for Coqui TTS?**
+
+They are in the zip file on the [Coqui TTS post on Patreon](https://www.patreon.com/posts/101388382).
+
+**Which voice cloning app should I start with today?**
+
+SECourses recommends [Ultimate TTS](https://www.patreon.com/posts/139297407), which has IndexTTS 2.5, OmniVoice and AuK in one app and has full video tutorials.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 
 ## 🐸Coqui.ai News
 - 📣 ⓍTTS, our production TTS model that can speak 13 languages, is released [Blog Post](https://coqui.ai/blog/tts/open_xtts), [Demo](https://huggingface.co/spaces/coqui/xtts), [Docs](https://tts.readthedocs.io/en/dev/models/xtts.html)
